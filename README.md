@@ -1,5 +1,7 @@
 #  A PyTorch implementation of the CoNNear auditory periphery model and the associated cochlear-domain loss function
 
+## Audio samples
+Audio samples are available [here](https://effajr.github.io/torch_connear/).
 
 ## Overview
 This repository provides a PyTorch reimplementation of the [CoNNear auditory periphery framework](https://github.com/HearingTechnology/CoNNear_periphery/tree/master), including:
