@@ -1,10 +1,10 @@
 #  A PyTorch implementation of the CoNNear auditory periphery model and the associated cochlear-domain loss function
 
 ## Audio samples
-Audio samples are available [here](https://effajr.github.io/torch_connear/).
+Audio samples are available [here](https://effajr.github.io/torch-connear/).
 
 ## Overview
-This repository provides a PyTorch reimplementation of the [CoNNear auditory periphery framework](https://github.com/HearingTechnology/CoNNear_periphery/tree/master), including:
+This repository provides a PyTorch reimplementation of the [CoNNear auditory periphery framework](https://github.com/HearingTechnology/CoNNear_periphery/tree/master), including:-
 
 - CoNNear<sub>cochlea</sub>: a convolutional model of cochlear mechanics and frequency selectivity.
 - CoNNear<sub>IHC</sub>: an inner-hair-cell stage modeling synaptic transduction and adaptation.
