@@ -89,7 +89,7 @@ loss = criterion(s_estim, s_target, lengths=lengths, orig_sr=16000)
 ## Citation
 If you use this implementation in research, please cite the original CoNNear publications:
 
-> **CoSDR loss**: Effa F. & Serizel R. CO-SDR: A Cochlear-Domain SDR Loss for Biophysically-Informed Speech Enhancement. 2026 19th International Workshop on Acoustic Signal Enhancement (IWAENC), Cremona, Italy, 2026, pp. 1-5, doi: [10.1109/IWAENC71538.2026.11798018](10.1109/IWAENC71538.2026.11798018).
+> **CoSDR loss**: Effa, F. & Serizel, R. CO-SDR: A Cochlear-Domain SDR Loss for Biophysically-Informed Speech Enhancement. 2026 19th International Workshop on Acoustic Signal Enhancement (IWAENC), Cremona, Italy, 2026, pp. 1-5, doi: [10.1109/IWAENC71538.2026.11798018](10.1109/IWAENC71538.2026.11798018).
 
 &nbsp;
 
